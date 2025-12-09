@@ -5,7 +5,7 @@ const list=document.getElementById("task")
 //add
 //fetch data from server code
 async function load(){
-    const res=await fetch("http://localhost:3000");
+    const res=await fetch("https://todolist-backend-bslj.onrender.com/");
     const data=await res.json();
 
     data.forEach(task => {
