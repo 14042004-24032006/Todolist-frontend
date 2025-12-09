@@ -1,0 +1,97 @@
+/* Page background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffe6f2, #e8f3ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Main container */
+#div1 {
+    background: white;
+    width: 350px;
+    margin-top: 40px;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border: 2px solid #ffd6e8;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #ff7ba8;
+    font-size: 28px;
+    margin-top: 0;
+    letter-spacing: 1px;
+}
+
+/* Card area */
+#card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Input box */
+#inputtask {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: 2px solid #b6d9ff;
+    outline: none;
+    transition: 0.2s;
+}
+
+#inputtask:focus {
+    border-color: #7cb5ff;
+    box-shadow: 0 0 5px #7cb5ff;
+}
+
+/* Buttons */
+button {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    color: white;
+}
+
+#addbtn {
+    background-color: #7ed9b6; /* pastel mint green */
+}
+
+#addbtn:hover {
+    background-color: #5ccaa0;
+}
+
+#delbtn {
+    background-color: #ffa8a8; /* soft baby red */
+}
+
+#delbtn:hover {
+    background-color: #ff8888;
+}
+
+/* Task List */
+#task {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#task li {
+    background: #fff9d9; /* light baby yellow */
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #7a5e5e;
+    list-style-position: inside;
+    box-shadow: 0 2px 6px rgba(255, 199, 199, 0.5);
+}
